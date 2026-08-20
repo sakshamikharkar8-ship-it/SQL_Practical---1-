@@ -9,16 +9,13 @@ CREATE TABLE BE (
     marks INT
 );
 
--- Insert modified records
+
 INSERT INTO BE VALUES ('ROHAN', 'DS', 22, 201, 'IIT', 95);
 INSERT INTO BE VALUES ('PRIYA', 'CSE', 21, 202, 'IIT', 87);
 INSERT INTO BE VALUES ('KABIR', 'CIVIL', 20, 203, 'IIT', 68);
 
--- Insert additional record
 INSERT INTO BE VALUES ('SANYA', 'AI', 21, 204, 'IIT', 92);
 
--- Fetch specific record
 SELECT * FROM BE WHERE dept = 'AI';
 
--- See all records
 SELECT * FROM BE;
